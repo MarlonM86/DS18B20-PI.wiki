@@ -14,4 +14,4 @@
    2. Die index.php stellt die verarbeiteten Daten für den User im Browser dar.
    3. Die style.css, formatiert die index.php in der gewünschten Form.
    4. Die temperature.php-Datei, holt sich die Daten aus der temperature.csv-Datei und bringt diese in die richtige Form.
-   5. Die script.js-Datei, verarbeitet die von der vorhergehenden Datei formatierten Daten und gibt diese an die index.php weiter. Die Daten werden alle 2 Sekundenaktualisiert, sodass der Nutzer immer aktuelle Daten vor sich hat.
+   5. Die script.js-Datei, verarbeitet die von der vorhergehenden Datei formatierten Daten und gibt diese an die index.php weiter. Die Daten werden alle 2 Sekunden aktualisiert, sodass der Nutzer immer aktuelle Daten vor sich hat.
