@@ -1,1 +1,1 @@
-Copyright 2023 MarlonM86         DS18B20-PI
+Copyright 2023 DS18B20-PI
