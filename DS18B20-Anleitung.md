@@ -18,11 +18,11 @@ _Quelle (Zeichnung): [Hier ...](https://www.sivakids.de/raspberry-pi-temperaturs
 
 Der Sensor muss mit der flachen Seite zu dir schauen, so wie auf der Zeichung zu erkennen.
 
-Der rechte Anschluss des Temperatursensors wird mit einem 3,3 Volt-Pin der GPIO verbunden (rotes Kabel). Hierfür nehmen wir Pin 1.
+Der rechte Anschluss des Temperatursensors wird mit einem **3,3 Volt-Pin** der GPIO verbunden (rotes Kabel). Hierfür nehmen wir **Pin 1**.
 
-Der GND-Anschluss (braunes Kabel) wird mit einem GND-Anschluss der GPIO verbunden (Pin 6).
+Der GND-Anschluss (braunes Kabel) wird mit einem **GND-Anschluss** der GPIO verbunden (**Pin 6**).
 
-Das Kabel Data verbindest Du mit Pin 7 des Raspis. Denn über diesen Anschluss werden die Messwerte später ausgelesen (graues Kabel).
+Das Kabel **Data **verbindest Du mit **Pin 7** des Raspis. Denn über diesen Anschluss werden die Messwerte später ausgelesen (graues Kabel).
 
 Schließlich wird noch der 4,7K Ohm-Widerstand als Pull-Up-Widerstand zwischen dem rechten und dem mittleren Anschluss des Sensors platziert.
 
