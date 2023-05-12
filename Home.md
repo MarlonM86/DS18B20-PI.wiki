@@ -4,4 +4,4 @@ Hier wird Ihnen gezeigt, wie Sie einen DS18B20-Temperatursensor erfolgreich an e
 
 ***
 
-
+[Vorraussetzungen](https://github.com/MarlonM86/DS18B20-PI/wiki/Vorraussetzungen)
