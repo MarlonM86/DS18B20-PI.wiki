@@ -9,6 +9,7 @@ __Für die nächsten Schritte, brauchen wir die Kommandozeile. Öffne bitte das 
        ![Raspberry-Konfiguration](https://www.sivakids.de/wp-content/uploads/2021/06/raspberry-pi-temperatursensor-aktivierung-schnittstelle-eindraht-bus.jpg "1-Wire-Aktivierung")
 
        _Quelle (Bild Raspberry Konfiguration): [Hier ...](https://www.sivakids.de/raspberry-pi-temperatursensor/)_ 
+     - Die Frage nach einem Neustart, beantworten wir mit "ja".
 
 1. Erstellen des Installations-Scriptes auf dem OS
    1. Bitte öffne eine leere Datei mit `sudo nano install-ds18b20.sh`
